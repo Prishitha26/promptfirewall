@@ -1,0 +1,22 @@
+# Virtual environment
+venv/
+.venv/
+
+# Python cache
+__pycache__/
+*.py[cod]
+*.egg-info/
+.pytest_cache/
+
+# Environment variables and secrets
+.env
+
+# Database and trained models
+*.db
+*.sqlite3
+models/*.joblib
+models/*.pkl
+
+# OS files
+.DS_Store
+Thumbs.db

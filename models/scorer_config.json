@@ -1,0 +1,8 @@
+{
+  "rule_weight": 1.0,
+  "ml_weight": 0.75,
+  "obfuscation_bonus_per_type": 10,
+  "max_obfuscation_bonus": 20,
+  "review_threshold": 35,
+  "block_threshold": 70
+}
