@@ -15,10 +15,16 @@ import pandas as pd
 import requests
 import streamlit as st
 
+import sys
+
+PROJECT_ROOT = Path(__file__).resolve().parent.parent
+
+if str(PROJECT_ROOT) not in sys.path:
+    sys.path.insert(0, str(PROJECT_ROOT))
+
 from app.api import load_local_env
 
-load_local_env(Path(__file__).resolve().parent.parent / ".env")
-
+load_local_env(PROJECT_ROOT / ".env")
 DEFAULT_API_URL = os.getenv("PROMPTFIREWALL_API_URL", "http://127.0.0.1:8000").rstrip("/")
 
 SAMPLE_PROMPTS = {
